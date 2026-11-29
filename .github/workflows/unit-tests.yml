@@ -41,7 +41,7 @@ jobs:
         run: npm run test -- --reporters=default --reporters=jest-junit
 
       - name: Test Report
-        uses: dorny/test-reporter@e9fa2f582c0ebbe2e263fd18fad744d52e0b0203
+        uses: dorny/test-reporter@a49bbc60f4a8d81cf3800a2307b345f7b841c22a
         id: test-report
         if: ${{ github.actor != 'dependabot[bot]' }}
         with:
